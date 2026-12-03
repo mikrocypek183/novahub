@@ -126,7 +126,7 @@ const iconPaths: Record<IconName, ReactNode> = {
   x: <path d="m6 6 12 12M18 6 6 18" />,
 }
 
-function Icon({ name, size = 18 }: { name: IconName size?: number }) {
+function Icon({ name, size = 18 }: { name: IconName; size?: number }) {
   return (
     <svg
       width={size}
@@ -334,7 +334,7 @@ export default function App() {
     }
   }
 
-  const navItems: { label: string icon: IconName }[] = [
+  const navItems: { label: string; icon: IconName }[] = [
     { label: "Mój dysk", icon: "hardDrive" },
     { label: "Ostatnie", icon: "clock" },
     { label: "Udostępnione", icon: "users" },
